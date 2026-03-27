@@ -29,7 +29,10 @@ export default function Navbar() {
 
         {/* Center: Logo */}
         <div className="absolute left-1/2 -translate-x-1/2">
-          <Link to={user?.role === 'admin' ? "/admin" : "/"} className="text-2xl md:text-3xl tracking-[0.3em] font-light uppercase">Atelier</Link>
+          <Link to={user?.role === 'admin' ? "/admin" : "/"} className="flex flex-col items-center justify-center group">
+            <span className="text-2xl md:text-3xl tracking-[0.4em] font-light uppercase leading-none mb-1 group-hover:text-accent-brown transition-colors">Dresscode</span>
+            <span className="text-[8px] tracking-[0.6em] uppercase font-bold opacity-40 group-hover:opacity-100 transition-opacity">Atelier</span>
+          </Link>
         </div>
 
         {/* Right: User, Cart */}

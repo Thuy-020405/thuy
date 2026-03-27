@@ -5,30 +5,30 @@ import { Link } from 'react-router-dom';
 
 const items = [
   {
-    title: "Spring 2026",
-    subtitle: "The Awakening",
-    image: "https://picsum.photos/seed/spring/1200/1600",
-    className: "md:col-span-2 md:row-span-2",
+    title: "Bliss Collection",
+    subtitle: "A Beautiful Soul",
+    image: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&q=80&w=1200",
+    className: "md:col-span-1 md:row-span-2",
     link: "/collections"
   },
   {
-    title: "Summer 2026",
-    subtitle: "Golden Hour",
-    image: "https://picsum.photos/seed/summer/800/1000",
-    className: "md:col-span-1 md:row-span-1",
+    title: "Luxurious",
+    subtitle: "Opulence & Style",
+    image: "https://images.unsplash.com/photo-1566933265975-998818988681?auto=format&fit=crop&q=80&w=1200",
+    className: "md:col-span-1 md:row-span-2",
     link: "/collections"
   },
   {
-    title: "Fall 2026",
-    subtitle: "Whispering Leaves",
-    image: "https://picsum.photos/seed/fall/800/1000",
-    className: "md:col-span-1 md:row-span-1",
+    title: "Bloom or Fade",
+    subtitle: "Your Move",
+    image: "https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&q=80&w=1200",
+    className: "md:col-span-1 md:row-span-3",
     link: "/collections"
   },
   {
-    title: "Winter 2026",
-    subtitle: "Silent Snow",
-    image: "https://picsum.photos/seed/winter/1200/800",
+    title: "The Cost of Love",
+    subtitle: "Emotional Depth",
+    image: "https://images.unsplash.com/photo-1508784411316-02b8cd4d3a3a?auto=format&fit=crop&q=80&w=1200",
     className: "md:col-span-2 md:row-span-1",
     link: "/collections"
   }
@@ -42,7 +42,7 @@ export default function BentoGrid() {
         <p className="text-muted-brown font-light max-w-xl">Explore our seasonal narratives, each a distinct chapter in the Atelier story.</p>
       </div>
       
-      <div className="grid grid-cols-1 md:grid-cols-3 md:grid-rows-3 gap-6 h-[1200px] md:h-[900px]">
+      <div className="grid grid-cols-1 md:grid-cols-3 md:grid-rows-3 gap-6 h-[1600px] md:h-[1000px]">
         {items.map((item, index) => (
           <motion.div
             key={index}

@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
-import { Heart, ShoppingBag, Check, ChevronRight, Minus, Plus, Share2, Ruler } from 'lucide-react';
+import { Heart, ShoppingBag, Check, ChevronRight, Minus, Plus, Share2, Ruler, ArrowRight } from 'lucide-react';
 import { toast } from 'react-toastify';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
@@ -38,8 +38,11 @@ export default function ProductDetail() {
         setReviews(allReviews);
         setActiveImageIndex(0); // Reset image index on product change
         
-        if (foundProduct && foundProduct.size && foundProduct.size.length > 0) {
-          setSelectedSize(foundProduct.size[0]);
+        if (foundProduct && foundProduct.stockBySize) {
+          const sizes = Object.keys(foundProduct.stockBySize);
+          if (sizes.length > 0) {
+            setSelectedSize(sizes[0]);
+          }
         }
         
         // Mock related products
@@ -197,7 +200,7 @@ export default function ProductDetail() {
                     </button>
                   </div>
                   <div className="grid grid-cols-4 gap-3">
-                    {['S', 'M', 'L', 'XL'].map(size => {
+                    {Object.keys(product.stockBySize || {}).map(size => {
                       const stock = product.stockBySize ? (product.stockBySize[size] || 0) : 0;
                       const isOutOfStock = stock === 0;
                       

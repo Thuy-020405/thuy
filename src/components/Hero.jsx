@@ -7,7 +7,7 @@ export default function Hero() {
     <section className="relative h-screen min-h-[700px] flex items-center overflow-hidden">
       <div className="absolute inset-0 z-0">
         <img 
-          src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=2070&auto=format&fit=crop" 
+          src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&q=80&w=1200" 
           alt="Editorial fashion" 
           className="w-full h-full object-cover brightness-90"
           referrerPolicy="no-referrer"
@@ -21,10 +21,10 @@ export default function Hero() {
           transition={{ duration: 1, ease: "easeOut" }}
           className="max-w-2xl"
         >
-          <span className="font-sans uppercase text-xs tracking-[0.4em] text-white/80 mb-6 block">Autumn / Winter 2024</span>
+          <span className="font-sans uppercase text-xs tracking-[0.4em] text-white/80 mb-6 block">New Arrivals 2026</span>
           <h1 className="text-6xl md:text-8xl text-white leading-[1.1] mb-10 font-light">
-            Poetry in <br />
-            <span className="italic">Motion</span>
+            Fashion <br />
+            <span className="italic">Daily</span>
           </h1>
           
           <div className="flex flex-wrap items-center gap-8">

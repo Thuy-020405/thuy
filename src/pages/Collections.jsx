@@ -13,40 +13,40 @@ import { useCart } from '../contexts/AppContext';
 
 const collections = [
   {
-    id: 'winter-2026',
-    name: 'Winter 2026',
-    title: 'Ethereal Warmth',
-    description: 'A collection focused on the luxury of comfort. Heavyweight cashmere, structured wool overcoats, and layered silhouettes designed for the coldest mornings.',
-    image: 'https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&q=80&w=1200',
+    id: 'bliss-collection',
+    name: 'Bliss Collection',
+    title: 'A Beautiful Soul',
+    description: 'Story of a beautiful but lost soul. A collection that explores the delicate balance between fragility and strength through ethereal textures and soft silhouettes.',
+    image: 'https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&q=80&w=1200',
+    color: 'bg-stone-100',
+    tag: '#Bliss'
+  },
+  {
+    id: 'luxurious',
+    name: 'Luxurious',
+    title: 'Opulence & Style',
+    description: 'Luxury is the pursuit of the extraordinary. This collection features the finest materials and exquisite craftsmanship, designed to elevate the senses and create a life of unparalleled comfort.',
+    image: 'https://images.unsplash.com/photo-1566933265975-998818988681?auto=format&fit=crop&q=80&w=1200',
+    color: 'bg-zinc-200',
+    tag: '#Luxurious'
+  },
+  {
+    id: 'bloom-or-fade',
+    name: 'Bloom or Fade',
+    title: 'Your Move',
+    description: 'It\'s not the future you\'re afraid of, but the repeating past. A bold collection that challenges the status quo with architectural lines and high-contrast textures.',
+    image: 'https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&q=80&w=1200',
+    color: 'bg-gray-100',
+    tag: '#BloomOrFade'
+  },
+  {
+    id: 'the-cost-of-love',
+    name: 'The Cost of Love',
+    title: 'Emotional Depth',
+    description: 'Exploring the weight of human connection. A collection that uses heavy drapes and deep, melancholic tones to tell a story of love, loss, and resilience.',
+    image: 'https://images.unsplash.com/photo-1508784411316-02b8cd4d3a3a?auto=format&fit=crop&q=80&w=1200',
     color: 'bg-stone-200',
-    tag: '#Winter2026'
-  },
-  {
-    id: 'fall-2026',
-    name: 'Fall 2026',
-    title: 'Architectural Lines',
-    description: 'Exploring the intersection of geometry and garment. Sharp tailoring meets fluid movement in a palette of deep earth tones and monochrome textures.',
-    image: 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&q=80&w=1200',
-    color: 'bg-zinc-300',
-    tag: '#Fall2026'
-  },
-  {
-    id: 'summer-2026',
-    name: 'Summer 2026',
-    title: 'Solaris',
-    description: 'Capturing the essence of light. Breathable Belgian linens and sheer silk organza in silhouettes that move with the summer breeze.',
-    image: 'https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&q=80&w=1200',
-    color: 'bg-orange-50',
-    tag: '#Summer2026'
-  },
-  {
-    id: 'spring-2026',
-    name: 'Spring 2026',
-    title: 'The Awakening',
-    description: 'Minimalist foundations for the changing season. Soft raw silks and fine-weave cottons that define effortless elegance.',
-    image: 'https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&q=80&w=1200',
-    color: 'bg-emerald-50',
-    tag: '#Spring2026'
+    tag: '#TheCostOfLove'
   }
 ];
 
